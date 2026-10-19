@@ -19,7 +19,7 @@
 
 ## Dataset
 
-The processed datasets used in MUST-FM can be downloaded from https://zenodo.org/records/20095042
+The processed datasets used in MUST-FM can be downloaded from https://zenodo.org/records/20095042. Download these processed datasets (.csv) and put them in the folder "data".
 
 ## Installation
 
